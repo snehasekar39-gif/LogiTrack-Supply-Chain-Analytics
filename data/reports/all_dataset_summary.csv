@@ -1,0 +1,9 @@
+dataset,total_rows,total_columns,missing_values,duplicate_rows
+logitrack_deliveries_expanded_cleaned.csv,3000,5,0,0
+logitrack_drivers_expanded_cleaned.csv,75,5,0,0
+logitrack_feedback_expanded_cleaned.csv,3000,5,0,0
+logitrack_routes_expanded_cleaned.csv,150,5,0,0
+logitrack_shipments_expanded_cleaned.csv,3000,8,0,0
+logitrack_vehicles_expanded_cleaned.csv,45,5,0,0
+logitrack_warehouses_expanded_cleaned.csv,15,6,0,0
+warehouses_cleaned.csv,15,7,0,0

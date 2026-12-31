@@ -1,0 +1,7 @@
+Category,Finding,Value,Metric
+Warehouse,City with highest warehouse capacity,Pune,19850.0
+Shipment,Month with highest shipments,2024-04,146.0
+Driver,Driver with highest shipments,61.0,57.0
+Vehicle,Vehicle with highest shipments,43.0,87.0
+Route,Route with highest shipments,138.0,34.0
+Priority,Most common shipment priority,Medium,1825.0

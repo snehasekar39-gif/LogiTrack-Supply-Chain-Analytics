@@ -1,0 +1,16 @@
+warehouse_id,name,city,state,capacity,status,capacity_level
+1,Warehouse_1,Mumbai,Maharashtra,18795,high,High
+2,Warehouse_2,Delhi,Delhi,3860,low,Low
+3,Warehouse_3,Bangalore,Karnataka,8390,low,Low
+4,Warehouse_4,Hyderabad,Telangana,14964,high,High
+5,Warehouse_5,Chennai,Tamil Nadu,14284,high,High
+6,Warehouse_6,Kolkata,West Bengal,9265,low,Low
+7,Warehouse_7,Pune,Maharashtra,19850,high,High
+8,Warehouse_8,Ahmedabad,Gujarat,7426,low,Low
+9,Warehouse_9,Jaipur,Rajasthan,17423,high,High
+10,Warehouse_10,Lucknow,Uttar Pradesh,14363,high,High
+11,Warehouse_11,Chandigarh,Punjab,19023,high,High
+12,Warehouse_12,Kochi,Kerala,11322,high,High
+13,Warehouse_13,Indore,Madhya Pradesh,4685,low,Low
+14,Warehouse_14,Nagpur,Maharashtra,3769,low,Low
+15,Warehouse_15,Patna,Bihar,5433,low,Low

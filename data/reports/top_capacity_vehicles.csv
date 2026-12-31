@@ -1,0 +1,11 @@
+vehicle_id,vehicle_type,capacity_kg,fuel_type,status
+6,Truck,4944,Diesel,Maintenance
+44,Truck,4744,Petrol,Active
+34,Truck,4491,Petrol,Active
+45,Truck,4141,Electric,Active
+1,Truck,3986,Petrol,Active
+4,Truck,3438,Petrol,Active
+13,Truck,3300,Diesel,Active
+42,Truck,3212,Electric,Active
+41,Truck,3141,Electric,Active
+12,Truck,2956,Diesel,Active

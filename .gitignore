@@ -1,0 +1,15 @@
+.venv/
+venv/
+
+.idea/
+
+__pycache__/
+*.pyc
+git status --short
+.env
+.streamlit/secrets.toml
+
+*.log
+.agents/
+.claude/.agents/
+.claude/

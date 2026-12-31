@@ -1,0 +1,5 @@
+status,total_deliveries,average_delay_hours,total_delay_hours,percentage
+Cancelled,141,0.0,0.0,4.7
+Delayed,480,25.394729166666664,12189.47,16.0
+Delivered,2232,3.139861111111111,7008.17,74.4
+In-Transit,147,0.0,0.0,4.9

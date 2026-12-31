@@ -1,0 +1,6 @@
+warehouse_id,name,city,state,capacity,status,capacity_level
+7,Warehouse_7,Pune,Maharashtra,19850,high,High
+11,Warehouse_11,Chandigarh,Punjab,19023,high,High
+1,Warehouse_1,Mumbai,Maharashtra,18795,high,High
+9,Warehouse_9,Jaipur,Rajasthan,17423,high,High
+4,Warehouse_4,Hyderabad,Telangana,14964,high,High

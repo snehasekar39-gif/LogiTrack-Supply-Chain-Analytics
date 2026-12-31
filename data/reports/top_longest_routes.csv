@@ -1,0 +1,11 @@
+route_id,origin_city,dest_city,distance_km,route_type
+17,Delhi,Hyderabad,2494,Standard
+12,Mumbai,Indore,2477,Standard
+2,Mumbai,Bangalore,2438,Standard
+150,Chandigarh,Lucknow,2330,Standard
+28,Delhi,Patna,2289,Standard
+136,Lucknow,Chandigarh,2281,Economy
+102,Ahmedabad,Hyderabad,2274,Standard
+10,Mumbai,Chandigarh,2257,Economy
+118,Jaipur,Kolkata,2251,Standard
+101,Ahmedabad,Bangalore,2243,Economy
